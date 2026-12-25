@@ -24,6 +24,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 * [Ionic View](http://apps.ionic.io/view-app) - Test and share your ionic app on iPhone without needing a Mac
 * [Ionic Framework generator](https://github.com/diegonetto/generator-ionic) - Yeoman generator for Ionic
 * [Capgo](https://capgo.app/) - Live updates / OTA for Capacitor apps.
+* [Native Update](https://nativeupdate.com/) - Live updates / OTA, store update prompts and in-app reviews for Capacitor apps (closed source, free plan).
 
 
 ## Tutorials and articles
